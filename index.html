@@ -45,6 +45,24 @@ dialog{border:0;padding:0;background:#fff;max-height:min(90vh,850px);box-shadow:
 
 </style>
   <title>Pray Like Christ | Make Him Known</title>
+
+  <style id="books-section-styles">
+    .books-section{background:#071827;color:#fff;padding:80px 0;border-top:1px solid rgba(255,255,255,.08)}
+    .books-head{max-width:760px;margin:0 auto 36px;text-align:center}
+    .books-head .small-label{color:#d9a72e}
+    .books-head h2{margin:.2em 0 .3em;font-size:clamp(2.2rem,6vw,4.8rem);line-height:.92;letter-spacing:-.03em}
+    .books-head p{color:#c8d0d8;font-size:1.05rem}
+    .books-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+    .book-card{display:flex;flex-direction:column;min-height:310px;padding:26px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(180deg,#0b2236 0%,#081b2c 100%);box-shadow:0 16px 45px rgba(0,0,0,.22)}
+    .book-card .book-kicker{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:#d9a72e;margin-bottom:12px;font-weight:700}
+    .book-card h3{font-size:1.75rem;line-height:1.03;margin:0 0 14px}
+    .book-card p{color:#c7d0d8;line-height:1.55;margin:0 0 24px}
+    .book-card .book-actions{margin-top:auto}
+    .book-card .button{width:100%;justify-content:center}
+    @media (max-width:980px){.books-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media (max-width:620px){.books-section{padding:58px 0}.books-grid{grid-template-columns:1fr}.book-card{min-height:0}}
+  </style>
+
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -152,9 +170,47 @@ dialog{border:0;padding:0;background:#fff;max-height:min(90vh,850px);box-shadow:
       </div>
     </section>
 
+
+    <section class="books-section" id="books">
+      <div class="page-width">
+        <div class="books-head">
+          <p class="small-label">BOOKS BY LAWRENCE MCGAFFIE, M.DIV.</p>
+          <h2>KEEP GROWING IN <em>PRAYER.</em></h2>
+          <p>Explore the Pray Like Christ collection for personal study, families, teens, men, and group discipleship.</p>
+        </div>
+        <div class="books-grid">
+          <article class="book-card">
+            <div class="book-kicker">The Original Book</div>
+            <h3>Pray Like Christ</h3>
+            <p>A practical biblical guide to learning from the prayer life of Jesus and growing in relationship with the Father.</p>
+            <div class="book-actions"><a class="button button-gold" href="https://www.amazon.com/s?k=Pray+Like+Christ+Lawrence+McGaffie" target="_blank" rel="noopener noreferrer">Shop on Amazon <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="book-card">
+            <div class="book-kicker">Teen Edition</div>
+            <h3>Pray Like Christ for Teens</h3>
+            <p>A teen-focused devotional and study edition connecting the same prayer lessons to school, identity, pressure, relationships, and everyday life.</p>
+            <div class="book-actions"><a class="button button-gold" href="https://www.amazon.com/s?k=Pray+Like+Christ+for+Teens+Lawrence+McGaffie" target="_blank" rel="noopener noreferrer">Shop on Amazon <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="book-card">
+            <div class="book-kicker">Men's Edition</div>
+            <h3>Men Like Christ</h3>
+            <p>A Christ-centered edition for men focused on prayer, family, work, responsibility, leadership, fatherhood, and faithful living.</p>
+            <div class="book-actions"><a class="button button-gold" href="https://www.amazon.com/s?k=Men+Like+Christ+Lawrence+McGaffie" target="_blank" rel="noopener noreferrer">Shop on Amazon <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="book-card">
+            <div class="book-kicker">Prayer Journal</div>
+            <h3>Pray Like Christ Prayer Journal</h3>
+            <p>A companion journal designed for reflection, group discussion, prayer notes, and applying the lessons of Pray Like Christ.</p>
+            <div class="book-actions"><a class="button button-gold" href="https://www.amazon.com/s?k=Pray+Like+Christ+Prayer+Journal+Lawrence+McGaffie" target="_blank" rel="noopener noreferrer">Shop on Amazon <span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
     <section class="final-cta"><div class="page-width final-inner"><div><p class="small-label">YOU CAN BEGIN TODAY</p><h2>YOU DON'T HAVE TO<br>PRAY <em>PERFECTLY.</em></h2><p>Just come to your Father. Start where you are.</p></div><a class="button button-gold" href="#the-prayer">Start with the model prayer <span aria-hidden="true">↗</span></a></div></section>
   </main>
-  <footer class="site-footer"><div class="page-width footer-main"><div><a href="#top" class="footer-brand">PRAY LIKE CHRIST<span>MAKE HIM KNOWN.</span></a><p>Inspired by the book <em>Pray Like Christ</em><br>Lawrence McGaffie, M.Div.</p></div><div class="footer-links"><a href="#the-prayer">The model prayer</a><a href="#teachings">Explore teachings</a><a href="#way-back">WAY BACK</a></div></div><div class="page-width footer-bottom"><span>© <span id="year">2026</span> Lawrence McGaffie. All rights reserved.</span><span>Matthew 6:9–13, NIV. Scripture text © Biblica, Inc.</span></div></footer>
+  <footer class="site-footer"><div class="page-width footer-main"><div><a href="#top" class="footer-brand">PRAY LIKE CHRIST<span>MAKE HIM KNOWN.</span></a><p>Inspired by the book <em>Pray Like Christ</em><br>Lawrence McGaffie, M.Div.</p></div><div class="footer-links"><a href="#the-prayer">The model prayer</a><a href="#teachings">Explore teachings</a><a href="#books">Books</a><a href="#way-back">WAY BACK</a></div></div><div class="page-width footer-bottom"><span>© <span id="year">2026</span> Lawrence McGaffie. All rights reserved.</span><span>Matthew 6:9–13, NIV. Scripture text © Biblica, Inc.</span></div></footer>
 
   <dialog id="teaching-dialog" class="lesson-dialog" aria-labelledby="dialog-title"><button class="dialog-close" type="button" id="lesson-close" aria-label="Close teaching">✕</button><div id="lesson-content"></div></dialog>
   <dialog id="guided-dialog" class="guided-dialog" aria-labelledby="guided-title"><div class="guided-shell"><div class="guided-header"><span>PRAY LIKE CHRIST / GUIDED PRAYER</span><button class="dialog-close" type="button" id="guided-close" aria-label="Close guided prayer">✕</button></div><div class="guide-progress"><div id="guide-progress-bar"></div></div><div class="guided-main"><p class="guided-count" id="guided-count">STEP 1 OF 10</p><h2 id="guided-title">Our Father</h2><p id="guided-meaning"></p><div class="guided-say"><span>YOU CAN START BY SAYING</span><p id="guided-practice"></p></div><p class="guided-question" id="guided-question"></p></div><div class="guided-controls"><button type="button" class="button button-outline-dark" id="guided-prev">Back</button><button type="button" class="button button-dark" id="guided-next">Next <span aria-hidden="true">→</span></button></div></div></dialog>
